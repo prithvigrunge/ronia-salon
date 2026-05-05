@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ronia Threading Salon
 
-## Getting Started
+A luxury, high-end website for Ronia Threading Salon in San Jose, California.
 
-First, run the development server:
+## Features
+
+- **Luxury Design System**: Gold (#C9A96E), Cream (#FAF7F2), Charcoal (#1A1A1A) color palette
+- **Cinematic Video Hero**: Silent, looping background video with gradient overlays
+- **Square Appointments Integration**: Embedded booking widget
+- **Responsive Design**: Mobile-first, works on all devices
+- **SEO Optimized**: Meta tags, sitemap, robots.txt
+- **CCPA Compliant**: Cookie consent banner
+- **Fast Performance**: Static export, optimized images
+
+## Tech Stack
+
+- Next.js 16 + React + TypeScript
+- Tailwind CSS v4
+- Framer Motion animations
+- Square Appointments API
+- Google Tag Manager
+
+## Services
+
+- **Threading**: Eye Brow Threading, Upper Lip, Full Face, and more
+- **Waxing**: Bikini, Full Leg, Half Leg, Arms, Under Arm, and combos
+- **Facial**: Herbal Facial
+
+## Business Info
+
+- **Phone**: (408) 666-4106
+- **Email**: roniathreadingsalon@gmail.com
+- **Address**: 5645 Cottle Rd, San Jose, CA 95123-3625
+- **Hours**: Monday - Sunday, 11:00 AM - 7:00 PM
+
+## Deployment
+
+### Vercel (Recommended)
+
+1. Push to GitHub
+2. Connect repo to Vercel
+3. Deploy automatically
+
+### Build Locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run build
+# Output in /out folder
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/
+├── app/              # Next.js pages
+├── components/       # React components
+│   ├── sections/     # Page sections
+│   └── ui/           # UI components
+├── config/           # Site configuration
+├── data/             # Pricing & services data
+├── hooks/            # Custom hooks
+├── lib/              # Utilities
+└── types/            # TypeScript types
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Environment Variables
 
-## Learn More
+None required - all config is in `src/config/site.ts`
 
-To learn more about Next.js, take a look at the following resources:
+## License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Private - Ronia Threading Salon
